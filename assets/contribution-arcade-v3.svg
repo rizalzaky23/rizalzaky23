@@ -402,7 +402,7 @@
     <rect x="758.5" y="35.5" width="11" height="11" rx="2.5" fill="#161b22"><title>2026-12-20 • 0</title></rect>
     <rect x="758.5" y="52.5" width="11" height="11" rx="2.5" fill="#006d32"><title>2026-12-21 • 9</title></rect>
     <rect x="758.5" y="69.5" width="11" height="11" rx="2.5" fill="#26a641"><title>2026-12-22 • 14</title></rect>
-    <rect x="758.5" y="86.5" width="11" height="11" rx="2.5" fill="#0e4429"><title>2026-12-23 • 1</title></rect>
+    <rect x="758.5" y="86.5" width="11" height="11" rx="2.5" fill="#0e4429"><title>2026-12-23 • 2</title></rect>
   </g>
   <g id="shots">
     <circle cx="764" cy="92" r="9" stroke="#39d353" stroke-width="1.5"/>
@@ -423,7 +423,7 @@
     </g>
     <g transform="translate(702,73)" filter="url(#badgeShadow)" opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.0000;0.0590;0.0690;0.1490;0.1590;1.0000"/>
       <rect x="-82" y="-11" width="164" height="22" rx="11" fill="#0a0f1d" stroke="#00f2fe" stroke-width="1.5"/>
-      <text y="4" text-anchor="middle" fill="white" font-size="10" font-weight="700">🎯 23 Dec • 1 contribution</text>
+      <text y="4" text-anchor="middle" fill="white" font-size="10" font-weight="700">🎯 23 Dec • 2 contributions</text>
     </g>
     <g transform="translate(666,0)">
       <g opacity="0"><animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.0000;0.2200;0.2230;0.2490;0.2540;1.0000"/>

@@ -137,7 +137,7 @@
     <g transform="translate(43, 309)">
       <circle r="10" fill="#02569B"/><path d="M-5 -5L3 -3L5 5L-3 3Z" fill="#00B4AB"/><path d="M-3 -3L5 5" stroke="#fff" stroke-width="1.2"/>
       <text x="17" y="4" fill="#e6edf3" font-size="13" font-weight="600">Dart</text>
-      <text x="285" y="4" text-anchor="end" fill="#00f2fe" font-size="12.5" font-weight="700">36 PWR</text>
+      <text x="285" y="4" text-anchor="end" fill="#00f2fe" font-size="12.5" font-weight="700">35 PWR</text>
     </g>
     <g transform="translate(43, 347)">
       <rect x="-10" y="-10" width="20" height="20" rx="4" fill="#f1e05a"/>
