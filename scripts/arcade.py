@@ -15,34 +15,26 @@ def animate(attribute, values, times):
             f'values="{values}" keyTimes="{key_times}"/>')
 
 
-def shot(target, start, highlight):
+def shot(target, start, show_date=False):
     x, y, day = target
-    hit = start + (.029 if highlight else .014)
-    color = "#00f2fe" if highlight else "#ff007f"
-    fade = animate("opacity", "0;0;1;1;0;0", [0, start, start + .003, hit, hit + .005, 1])
-    move = animate("y", f"139;139;{y};{y}", [0, start, hit, 1])
-    burst = animate("r", "3;3;18;18", [0, hit, hit + .025, 1])
-    flash = animate("opacity", "0;0;1;0;0", [0, hit, hit + .005, hit + .03, 1])
+    hit = start + .017
+    fade = animate("opacity", "0;0;1;1;0;0", [0, start, start + .002, hit, hit + .003, 1])
+    move = animate("y", f"165;165;{y};{y}", [0, start, hit, 1])
+    burst = animate("r", "3;3;12;12", [0, hit, hit + .018, 1])
+    flash = animate("opacity", "0;0;1;0;0", [0, hit, hit + .003, hit + .018, 1])
     result = f"""    <g transform="translate({x},0)">
-      <g opacity="0">{fade}
-        <rect x="-6" width="4" height="26" rx="2" fill="{color}">{move}</rect>
-        <rect x="2" width="4" height="26" rx="2" fill="{color}">{move}</rect>
-        <rect x="-5" width="2" height="22" rx="1" fill="white">{move}</rect>
-        <rect x="3" width="2" height="22" rx="1" fill="white">{move}</rect>
-      </g>
-      <circle cy="{y}" r="3" stroke="{color}" stroke-width="2" opacity="0">{burst}{flash}</circle>
-      <circle cy="{y}" r="5" fill="white" opacity="0">{flash}</circle>
+      <use href="#volley" opacity="0">{fade}{move}</use>
+      <circle cy="{y}" r="3" stroke="#00f2fe" stroke-width="1.5" opacity="0">{burst}{flash}</circle>
     </g>"""
-    if highlight:
-        label_x = max(98, min(x, 702))
+    if show_date:
+        label_x = max(144, min(x, 656))
         when = date.fromisoformat(day["date"])
         count = day["contributionCount"]
-        label = f"🎯 {when.day} {when:%b} • {count} contribution" + ("s" if count != 1 else "")
-        show = animate("opacity", "0;0;1;1;0;0", [0, hit, hit + .01, hit + .09, hit + .1, 1])
+        label = f"{when.day} {when:%b} • {count} contribution" + ("s" if count != 1 else "")
+        show = animate("opacity", "0;0;1;1;0;0", [0, hit, hit + .01, hit + .125, hit + .14, 1])
         result += f"""
-    <g transform="translate({label_x},{y - 19})" filter="url(#badgeShadow)" opacity="0">{show}
-      <rect x="-82" y="-11" width="164" height="22" rx="11" fill="#0a0f1d" stroke="{color}" stroke-width="1.5"/>
-      <text y="4" text-anchor="middle" fill="white" font-size="10" font-weight="700">{label}</text>
+    <g transform="translate({label_x},21)" opacity="0">{show}
+      <text y="5" text-anchor="middle" fill="white" font-size="16" font-weight="700">{label}</text>
     </g>"""
     return result
 
@@ -71,17 +63,18 @@ def arcade(weeks):
     <circle cx="{x}" cy="{y}" r="14" stroke="#39d353" opacity=".45"/>""" for x, y, _ in highlights]
     shots, path = [], []
     for i, target in enumerate(highlights):
-        start = .03 + i * .19
-        path.extend([(start - .03, target[0]), (start + .10, target[0])])
-        shots.append(shot(target, start, True))
+        start = i * .18
+        path.extend([(start, target[0]), (start + .14, target[0])])
+        for j in range(5):
+            shots.append(shot(target, start + .01 + j * .03, show_date=j == 0))
 
-    # Sweep back through up to fourteen active days spread across the year.
-    n = min(14, len(active))
+    # Keep the ship aligned with each launch as it sweeps back across the calendar.
+    n = min(24, len(active))
     for i in range(n):
         target = active[round(i * (len(active) - 1) / max(n - 1, 1))]
-        start = .59 + .28 * i / max(n - 1, 1)
+        start = .56 + .40 * i / max(n - 1, 1)
         path.append((start, target[0]))
-        shots.append(shot(target, start, False))
+        shots.append(shot(target, start))
     if not path:
         path = [(0, 36), (.5, 764)]
     path.append((1, path[0][1]))

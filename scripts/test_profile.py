@@ -1,6 +1,7 @@
 import unittest
 from xml.etree import ElementTree
 
+from arcade import arcade
 from update_profile import current_streak, generate, top_languages
 
 
@@ -35,7 +36,7 @@ class ProfileTests(unittest.TestCase):
         cards = generate(user, repos, "avatar")
         self.assertEqual(len(cards), 10)
         self.assertEqual(cards, generate(user, repos, "avatar"))
-        self.assertNotIn("🎯", cards["contribution-arcade-v3"])
+        self.assertNotIn('<use href="#volley"', cards["contribution-arcade-v3"])
         self.assertIn("A &amp; B", cards["card-animated"])
         self.assertIn("one &lt;two&gt; &amp; three", cards["card-02-spotbot"])
 
@@ -58,3 +59,12 @@ class ProfileTests(unittest.TestCase):
         calendar["totalContributions"] = 8
         with self.assertRaises(ValueError):
             generate(user, repos, "avatar")
+
+    def test_arcade_bursts(self):
+        weeks = [dict(contributionDays=[day(1)]) for _ in range(53)]
+        shots = ElementTree.fromstring("<g>" + arcade(weeks)["shots"] + "</g>")
+        launches = [float(beam.find("animate").get("keyTimes").split(";")[1])
+                    for beam in shots.iter("use")]
+        self.assertEqual(len(launches), 39)
+        self.assertEqual(len(list(shots.iter("text"))), 3)
+        self.assertTrue(all(0 < b - a < .08 for a, b in zip(launches, launches[1:])))
