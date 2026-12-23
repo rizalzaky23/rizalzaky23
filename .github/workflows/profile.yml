@@ -2,10 +2,12 @@ name: Sync profile
 
 on:
   schedule:
-    - cron: "2-59/5 * * * *"
+    - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
+  watch:
+    types: [started]
 
 permissions:
   contents: write
@@ -23,18 +25,31 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+          fetch-depth: 0
       - name: Generate SVGs from GitHub
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_profile.py
       - name: Publish changed cards
         run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- assets/*.svg
-          if git diff --cached --quiet; then
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GitHub profile stats"
+          fi
+
+          # Pin each image to its own revision so a cached main URL cannot serve old data.
+          for file in assets/*.svg; do
+            revision=$(git log -1 --format=%H -- "$file")
+            url="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$revision/$file"
+            sed -Ei "s|src=\"[^\"]*/$file\"|src=\"$url\"|g" README.md
+          done
+          if ! git diff --quiet -- README.md; then
+            git commit -m "chore: link profile cards to their latest revisions" -- README.md
+          fi
+          if git diff --quiet origin/main HEAD; then
             echo "Profile already up to date."
             exit 0
           fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "chore: refresh GitHub profile stats"
           git push origin HEAD:main
