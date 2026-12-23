@@ -47,23 +47,25 @@
   <!-- Box 2: Followers -->
   <g transform="translate(210, 160)" class="stat-card">
     <rect width="180" height="95" rx="14" fill="url(#boxBg)" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
-    <text x="20" y="48" class="stat-num" fill="#00f2fe" font-size="30" font-weight="800">12</text>
+    <text x="20" y="48" class="stat-num" fill="#00f2fe" font-size="30" font-weight="800">16</text>
     <text x="20" y="74" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="1.4">FOLLOWERS</text>
   </g>
 
   <!-- Box 3: Contributions -->
   <g transform="translate(10, 275)" class="stat-card">
     <rect width="180" height="95" rx="14" fill="url(#boxBg)" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
-    <text x="20" y="48" class="stat-num accent-cyan" fill="#00f2fe" font-size="30" font-weight="800">434</text>
+    <text x="20" y="48" class="stat-num accent-cyan" fill="#00f2fe" font-size="30" font-weight="800">608</text>
     <text x="20" y="74" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="1.4">CONTRIBUTIONS</text>
   </g>
 
   <!-- Box 4: Day Streak -->
   <g transform="translate(210, 275)" class="stat-card">
     <rect width="180" height="95" rx="14" fill="url(#boxBg)" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
-    <text x="20" y="48" class="stat-num" fill="#00f2fe" font-size="30" font-weight="800">0</text>
+    <text x="20" y="48" class="stat-num" fill="#00f2fe" font-size="30" font-weight="800">3</text>
     <text x="20" y="74" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="1.4">DAY STREAK</text>
   </g>
+
+  <text x="10" y="415" fill="#8b949e" font-size="13" font-weight="500"><tspan fill="#00f2fe" font-weight="700">340</tspan> commits in the last year</text>
 
   <!-- Watermark Credit -->
   <text x="390" y="415" text-anchor="end" fill="#6e7681" font-size="10" font-weight="500" letter-spacing="0.5">gitskins.com</text>

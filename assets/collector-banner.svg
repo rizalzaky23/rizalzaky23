@@ -46,8 +46,8 @@
   <g transform="translate(35, 30)">
     <text x="0" y="0" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="2">COLLECTOR CARD</text>
     <text x="0" y="28" fill="#ffffff" font-size="23" font-weight="800" letter-spacing="0.2">Rizal Zaky</text>
-    <text x="0" y="52" fill="#c9d1d9" font-size="13.5" font-weight="500">Dart developer. Working on <tspan fill="#00f2fe" font-weight="700">SAMUDRA</tspan> right now.</text>
-    <text x="0" y="78" fill="#8b949e" font-size="12" font-weight="500">12 followers  •  17 repositories  •  <tspan fill="#f6d365">★</tspan> 1 stars</text>
+    <text x="0" y="52" fill="#c9d1d9" font-size="13.5" font-weight="500">Dart developer. Latest public push to <tspan fill="#00f2fe" font-weight="700">neko</tspan></text>
+    <text x="0" y="78" fill="#8b949e" font-size="12" font-weight="500">16 followers  •  19 public repositories  •  <tspan fill="#f6d365">★</tspan> 1 star</text>
   </g>
 
   <!-- Circular Avatar on Right with Glowing Ring -->

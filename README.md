@@ -1,3 +1,11 @@
+<!--
+  GitHub Actions fills scripts/templates/*.svg with data from scripts/profile.graphql.
+  Edit the templates, then run python3 scripts/update_profile.py with gh authenticated
+  or use Actions > Sync profile > Run workflow. Generated SVGs live in assets/.
+  Commits and contributions cover GitHub's past year. Language shares use bytes
+  in public, non-fork repositories. The four featured projects are in PROJECTS.
+-->
+
 <div align="center">
 
   <!-- TOP SECTION: Animated Collector Card + Stats Header -->

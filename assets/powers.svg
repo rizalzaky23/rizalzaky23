@@ -29,66 +29,43 @@
   <!-- Title -->
   <text x="35" y="32" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="2">POWERS</text>
 
-  <!-- Progress Rows -->
-  
-    <!-- Dart -->
-    <g>
-      <circle cx="42" cy="58" r="8" fill="#02569B" />
-        <path d="M38 54L44 56L46 62L40 60Z" fill="#00f2fe" />
-      <text x="60" y="62" fill="#e6edf3" font-size="13" font-weight="600">Dart</text>
-      <!-- Background track -->
-      <rect x="210" y="53" width="510" height="10" rx="5" fill="#161e2e" />
-      <!-- Progress Bar -->
-      <rect class="prog-bar" x="210" y="53" width="178" height="10" rx="5" fill="#00f2fe" />
-      <!-- Percentage -->
-      <text x="760" y="62" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace, monospace">35%</text>
-    </g>
-    <!-- JavaScript -->
-    <g>
-      <rect x="34" y="85" width="16" height="16" rx="3" fill="#f7df1e" />
-        <text x="42" y="96" text-anchor="middle" fill="#000" font-size="8.5" font-weight="900" font-family="monospace">JS</text>
-      <text x="60" y="97" fill="#e6edf3" font-size="13" font-weight="600">JavaScript</text>
-      <!-- Background track -->
-      <rect x="210" y="88" width="510" height="10" rx="5" fill="#161e2e" />
-      <!-- Progress Bar -->
-      <rect class="prog-bar" x="210" y="88" width="107" height="10" rx="5" fill="#f7df1e" />
-      <!-- Percentage -->
-      <text x="760" y="97" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace, monospace">21%</text>
-    </g>
-    <!-- PHP -->
-    <g>
-      <rect x="34" y="122" width="16" height="13" rx="3" fill="#777bb4" />
-        <text x="42" y="132" text-anchor="middle" fill="#fff" font-size="6.5" font-weight="900" font-family="monospace">PHP</text>
-      <text x="60" y="132" fill="#e6edf3" font-size="13" font-weight="600">PHP</text>
-      <!-- Background track -->
-      <rect x="210" y="123" width="510" height="10" rx="5" fill="#161e2e" />
-      <!-- Progress Bar -->
-      <rect class="prog-bar" x="210" y="123" width="66" height="10" rx="5" fill="#777bb4" />
-      <!-- Percentage -->
-      <text x="760" y="132" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace, monospace">13%</text>
-    </g>
-    <!-- TypeScript -->
-    <g>
-      <rect x="34" y="155" width="16" height="16" rx="3" fill="#3178c6" />
-        <text x="42" y="166" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="900" font-family="monospace">TS</text>
-      <text x="60" y="167" fill="#e6edf3" font-size="13" font-weight="600">TypeScript</text>
-      <!-- Background track -->
-      <rect x="210" y="158" width="510" height="10" rx="5" fill="#161e2e" />
-      <!-- Progress Bar -->
-      <rect class="prog-bar" x="210" y="158" width="61" height="10" rx="5" fill="#3178c6" />
-      <!-- Percentage -->
-      <text x="760" y="167" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace, monospace">12%</text>
-    </g>
-    <!-- HTML -->
-    <g>
-      <rect x="34" y="190" width="16" height="16" rx="3" fill="#e34f26" />
-        <text x="42" y="201" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="900" font-family="monospace">5</text>
-      <text x="60" y="202" fill="#e6edf3" font-size="13" font-weight="600">HTML</text>
-      <!-- Background track -->
-      <rect x="210" y="193" width="510" height="10" rx="5" fill="#161e2e" />
-      <!-- Progress Bar -->
-      <rect class="prog-bar" x="210" y="193" width="35" height="10" rx="5" fill="#e34f26" />
-      <!-- Percentage -->
-      <text x="760" y="202" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600" font-family="ui-monospace, monospace">7%</text>
-    </g>
+  <g transform="translate(42, 58)">
+    <g transform="scale(.8)"><circle r="10" fill="#02569B"/><path d="M-5 -5L3 -3L5 5L-3 3Z" fill="#00B4AB"/><path d="M-3 -3L5 5" stroke="#fff" stroke-width="1.2"/></g>
+    <text x="18" y="4" fill="#e6edf3" font-size="13" font-weight="600">Dart</text>
+    <rect x="168" y="-5" width="510" height="10" rx="5" fill="#161e2e"/>
+    <rect x="168" y="-5" width="184" height="10" rx="5" fill="#00f2fe"/>
+    <text x="718" y="4" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600">36%</text>
+  </g>
+  <g transform="translate(42, 93)">
+    <g transform="scale(.8)"><rect x="-10" y="-10" width="20" height="20" rx="4" fill="#f1e05a"/>
+        <text y="3" text-anchor="middle" font-size="9" font-weight="900" fill="#000">JS</text></g>
+    <text x="18" y="4" fill="#e6edf3" font-size="13" font-weight="600">JavaScript</text>
+    <rect x="168" y="-5" width="510" height="10" rx="5" fill="#161e2e"/>
+    <rect x="168" y="-5" width="102" height="10" rx="5" fill="#f1e05a"/>
+    <text x="718" y="4" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600">20%</text>
+  </g>
+  <g transform="translate(42, 128)">
+    <g transform="scale(.8)"><rect x="-10" y="-10" width="20" height="20" rx="4" fill="#3178c6"/>
+        <text y="3" text-anchor="middle" font-size="9" font-weight="900" fill="#fff">TS</text></g>
+    <text x="18" y="4" fill="#e6edf3" font-size="13" font-weight="600">TypeScript</text>
+    <rect x="168" y="-5" width="510" height="10" rx="5" fill="#161e2e"/>
+    <rect x="168" y="-5" width="61" height="10" rx="5" fill="#3178c6"/>
+    <text x="718" y="4" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600">12%</text>
+  </g>
+  <g transform="translate(42, 163)">
+    <g transform="scale(.8)"><rect x="-10" y="-10" width="20" height="20" rx="4" fill="#4F5D95"/>
+        <text y="3" text-anchor="middle" font-size="9" font-weight="900" fill="#fff">PHP</text></g>
+    <text x="18" y="4" fill="#e6edf3" font-size="13" font-weight="600">PHP</text>
+    <rect x="168" y="-5" width="510" height="10" rx="5" fill="#161e2e"/>
+    <rect x="168" y="-5" width="56" height="10" rx="5" fill="#4F5D95"/>
+    <text x="718" y="4" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600">11%</text>
+  </g>
+  <g transform="translate(42, 198)">
+    <g transform="scale(.8)"><rect x="-10" y="-10" width="20" height="20" rx="4" fill="#e34c26"/>
+        <text y="3" text-anchor="middle" font-size="9" font-weight="900" fill="#fff">5</text></g>
+    <text x="18" y="4" fill="#e6edf3" font-size="13" font-weight="600">HTML</text>
+    <rect x="168" y="-5" width="510" height="10" rx="5" fill="#161e2e"/>
+    <rect x="168" y="-5" width="31" height="10" rx="5" fill="#e34c26"/>
+    <text x="718" y="4" text-anchor="end" fill="#8b949e" font-size="12" font-weight="600">6%</text>
+  </g>
 </svg>

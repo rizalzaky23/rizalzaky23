@@ -34,7 +34,8 @@
 
       <!-- Description -->
       <text x="0" y="50" fill="#8b949e" font-size="12.5" font-weight="400">A project in progress.</text>
-      
+      <text x="0" y="67" fill="#8b949e" font-size="12.5" font-weight="400"></text>
+
 
       <!-- Footer stats -->
       <g transform="translate(0, 92)">
@@ -45,7 +46,7 @@
         <text x="38" y="11" fill="#8b949e" font-size="12" font-weight="500">⑂  <tspan fill="#c9d1d9">0</tspan></text>
 
         <!-- Language Icon & Name -->
-        <rect x="82" y="1" width="13" height="13" rx="3" fill="#f05138" />
+        <rect x="82" y="1" width="13" height="13" rx="3" fill="#F05138" />
         <text x="102" y="11" fill="#c9d1d9" font-size="12.5" font-weight="600">Swift</text>
       </g>
     </g>

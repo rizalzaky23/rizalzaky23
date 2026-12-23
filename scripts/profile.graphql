@@ -1,0 +1,32 @@
+query($login: String!, $endCursor: String) {
+  user(login: $login) {
+    login
+    name
+    createdAt
+    avatarUrl(size: 460)
+    followers { totalCount }
+    contributionsCollection {
+      totalCommitContributions
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date weekday contributionCount contributionLevel } }
+      }
+    }
+    repositories(first: 50, after: $endCursor, ownerAffiliations: OWNER,
+                 privacy: PUBLIC, orderBy: {field: PUSHED_AT, direction: DESC}) {
+      totalCount
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        name
+        description
+        stargazerCount
+        forkCount
+        isFork
+        primaryLanguage { name color }
+        languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
+          edges { size node { name color } }
+        }
+      }
+    }
+  }
+}

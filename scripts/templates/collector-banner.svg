@@ -1,0 +1,62 @@
+<svg width="800" height="145" viewBox="0 0 800 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bannerBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8a2be2" />
+      <stop offset="50%" stop-color="#4facfe" />
+      <stop offset="100%" stop-color="#00f2fe" />
+    </linearGradient>
+
+    <linearGradient id="bannerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d121e" />
+      <stop offset="100%" stop-color="#111726" />
+    </linearGradient>
+
+    <linearGradient id="avatarRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#ff007f" />
+      <stop offset="100%" stop-color="#8a2be2" />
+    </linearGradient>
+
+    <clipPath id="circleAvatarClip">
+      <circle cx="715" cy="72" r="42" />
+    </clipPath>
+  </defs>
+
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+    @keyframes ringRotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes glowSubtle {
+      0%, 100% { filter: drop-shadow(0 0 8px rgba(0, 242, 254, 0.3)); }
+      50% { filter: drop-shadow(0 0 14px rgba(138, 43, 226, 0.4)); }
+    }
+    .banner-border {
+      animation: glowSubtle 5s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Banner Card Background & Gradient Border -->
+  <rect class="banner-border" x="5" y="5" width="790" height="135" rx="16" fill="url(#bannerBg)" stroke="url(#bannerBorderGrad)" stroke-width="2" />
+
+  <!-- Content Left -->
+  <g transform="translate(35, 30)">
+    <text x="0" y="0" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="2">COLLECTOR CARD</text>
+    <text x="0" y="28" fill="#ffffff" font-size="23" font-weight="800" letter-spacing="0.2">$name</text>
+    <text x="0" y="52" fill="#c9d1d9" font-size="13.5" font-weight="500">$focus<tspan fill="#00f2fe" font-weight="700">$latest</tspan></text>
+    <text x="0" y="78" fill="#8b949e" font-size="12" font-weight="500">$followers followers  •  $repos public repositories  •  <tspan fill="#f6d365">★</tspan> $star_label</text>
+  </g>
+
+  <!-- Circular Avatar on Right with Glowing Ring -->
+  <g>
+    <!-- Glowing Outer Ring -->
+    <circle cx="715" cy="72" r="45" fill="none" stroke="url(#avatarRingGrad)" stroke-width="3" opacity="0.9" />
+    <!-- Avatar Image -->
+    <g clip-path="url(#circleAvatarClip)">
+      <image href="$avatar" x="670" y="27" width="90" height="90" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+</svg>
