@@ -54,7 +54,7 @@
   <!-- Box 3: Contributions -->
   <g transform="translate(10, 275)" class="stat-card">
     <rect width="180" height="95" rx="14" fill="url(#boxBg)" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
-    <text x="20" y="48" class="stat-num accent-cyan" fill="#00f2fe" font-size="30" font-weight="800">620</text>
+    <text x="20" y="48" class="stat-num accent-cyan" fill="#00f2fe" font-size="30" font-weight="800">629</text>
     <text x="20" y="74" fill="#8b949e" font-size="10.5" font-weight="700" letter-spacing="1.4">CONTRIBUTIONS</text>
   </g>
 
