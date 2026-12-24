@@ -407,6 +407,7 @@
     <rect x="758.5" y="52.5" width="11" height="11" rx="2.5" fill="#006d32"><title>2026-12-21 • 9</title></rect>
     <rect x="758.5" y="69.5" width="11" height="11" rx="2.5" fill="#26a641"><title>2026-12-22 • 14</title></rect>
     <rect x="758.5" y="86.5" width="11" height="11" rx="2.5" fill="#39d353"><title>2026-12-23 • 22</title></rect>
+    <rect x="758.5" y="103.5" width="11" height="11" rx="2.5" fill="#161b22"><title>2026-12-24 • 0</title></rect>
   </g>
   <g id="shots">
     <circle cx="764" cy="92" r="9" stroke="#39d353" stroke-width="1.5"/>
