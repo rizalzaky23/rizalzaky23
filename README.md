@@ -11,7 +11,7 @@
   <!-- TOP SECTION: Animated Collector Card + Stats Header -->
   <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/25a227caccff7f8d822a4d45a778ed986023bbb1/assets/card-animated.svg" width="375" alt="Rizal Zaky Animated Collector Card" />
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/c9f4d0be938d138c30f4f3d35c4d4981c01b5d7d/assets/stats-panel.svg" width="415" alt="Profile Stats" />
+  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/2f0c2aa29eb8a175dcf12680abf9609b8641c0be/assets/stats-panel.svg" width="415" alt="Profile Stats" />
 
   <br />
 
@@ -21,7 +21,7 @@
   <br /><br />
 
   <!-- CONTRIBUTOR SECTION: Arcade Shooter Heatmap (Animated Spaceship Continuous Fire) -->
-  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/58d71004236cb7163534e63f8276c6981b60cf5a/assets/contribution-arcade-v3.svg" width="800" alt="GitHub Contribution Space Arcade" />
+  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/2f0c2aa29eb8a175dcf12680abf9609b8641c0be/assets/contribution-arcade-v3.svg" width="800" alt="GitHub Contribution Space Arcade" />
 
   <br />
 
