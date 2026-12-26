@@ -11,7 +11,7 @@
   <!-- TOP SECTION: Animated Collector Card + Stats Header -->
   <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/25a227caccff7f8d822a4d45a778ed986023bbb1/assets/card-animated.svg" width="375" alt="Rizal Zaky Animated Collector Card" />
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/8c21664ac274faff789bb3e5592704dc1a18277f/assets/stats-panel.svg" width="415" alt="Profile Stats" />
+  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/18f44b8a59b0cc3f7d137bce9e76f4f55a0499fb/assets/stats-panel.svg" width="415" alt="Profile Stats" />
 
   <br />
 
@@ -21,13 +21,13 @@
   <br /><br />
 
   <!-- CONTRIBUTOR SECTION: Arcade Shooter Heatmap (Animated Spaceship Continuous Fire) -->
-  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/8c21664ac274faff789bb3e5592704dc1a18277f/assets/contribution-arcade-v3.svg" width="800" alt="GitHub Contribution Space Arcade" />
+  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/18f44b8a59b0cc3f7d137bce9e76f4f55a0499fb/assets/contribution-arcade-v3.svg" width="800" alt="GitHub Contribution Space Arcade" />
 
   <br />
 
   <!-- PROFILE SIGNAL: Live Stats & GitHub Badge -->
   <a href="https://github.com/rizalzaky23">
-    <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/8c21664ac274faff789bb3e5592704dc1a18277f/assets/profile-signal.svg" width="800" alt="Profile Signal Stats" />
+    <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/18f44b8a59b0cc3f7d137bce9e76f4f55a0499fb/assets/profile-signal.svg" width="800" alt="Profile Signal Stats" />
   </a>
 
   <br /><br />
