@@ -11,23 +11,23 @@
   <!-- TOP SECTION: Animated Collector Card + Stats Header -->
   <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/25a227caccff7f8d822a4d45a778ed986023bbb1/assets/card-animated.svg" width="375" alt="Rizal Zaky Animated Collector Card" />
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/a31b709a3c48fa45297c2c4e6722f722b07644b4/assets/stats-panel.svg" width="415" alt="Profile Stats" />
+  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/76e56e65bbd4a29a175dad030669918c8c3eb1ae/assets/stats-panel.svg" width="415" alt="Profile Stats" />
 
   <br />
 
   <!-- MIDDLE SECTION: Collector Card Bio Banner -->
-  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/461f1f0b31d556f89acd9d799657a76f2a3900b2/assets/collector-banner.svg" width="800" alt="Collector Card Bio" />
+  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/76e56e65bbd4a29a175dad030669918c8c3eb1ae/assets/collector-banner.svg" width="800" alt="Collector Card Bio" />
 
   <br /><br />
 
   <!-- CONTRIBUTOR SECTION: Arcade Shooter Heatmap (Animated Spaceship Continuous Fire) -->
-  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/a31b709a3c48fa45297c2c4e6722f722b07644b4/assets/contribution-arcade-v3.svg" width="800" alt="GitHub Contribution Space Arcade" />
+  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/76e56e65bbd4a29a175dad030669918c8c3eb1ae/assets/contribution-arcade-v3.svg" width="800" alt="GitHub Contribution Space Arcade" />
 
   <br />
 
   <!-- PROFILE SIGNAL: Live Stats & GitHub Badge -->
   <a href="https://github.com/rizalzaky23">
-    <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/a31b709a3c48fa45297c2c4e6722f722b07644b4/assets/profile-signal.svg" width="800" alt="Profile Signal Stats" />
+    <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/76e56e65bbd4a29a175dad030669918c8c3eb1ae/assets/profile-signal.svg" width="800" alt="Profile Signal Stats" />
   </a>
 
   <br /><br />
