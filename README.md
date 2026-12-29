@@ -21,7 +21,7 @@
   <br /><br />
 
   <!-- CONTRIBUTOR SECTION: Arcade Shooter Heatmap (Animated Spaceship Continuous Fire) -->
-  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/d734fc0ebe6f6870e67572f2cc41a15c39d5ae65/assets/contribution-arcade-v3.svg" width="800" alt="GitHub Contribution Space Arcade" />
+  <img src="https://raw.githubusercontent.com/rizalzaky23/rizalzaky23/810014fcd4a75c35be9e1b94914644d923daa5bd/assets/contribution-arcade-v3.svg" width="800" alt="GitHub Contribution Space Arcade" />
 
   <br />
 
